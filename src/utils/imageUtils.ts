@@ -1,0 +1,2 @@
+export const FALLBACK_IMAGE =
+  "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600";
